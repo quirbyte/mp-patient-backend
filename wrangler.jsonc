@@ -1,5 +1,11 @@
 {
+  "name": "pathology-patient-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-04",
   "r2_buckets": [
-    { "binding": "REPORTS_BUCKET", "bucket_name": "pathology-reports-private" }
+    {
+      "binding": "pathology_reports_private",
+      "bucket_name": "pathology-reports-private"
+    }
   ]
 }

@@ -55,7 +55,7 @@ app.route("/api/v1/reports", reportsRoutes);
 app.route("/api/v1/payments", paymentsRoutes);
 app.route("/api/v1/notifications", notificationsRoutes);
 
-app.notFound((c) => c.json({ error: "Not found" }, 404));
+app.notFound((c) => c.json({ error: "Page Not found" }, 404));
 
 app.onError((err, c) => {
   if (err instanceof HTTPException) {
