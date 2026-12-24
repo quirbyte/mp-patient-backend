@@ -1,0 +1,5 @@
+{
+  "r2_buckets": [
+    { "binding": "REPORTS_BUCKET", "bucket_name": "pathology-reports-private" }
+  ]
+}
